@@ -11,29 +11,6 @@
 
 ---
 
-## Setup Steps
-
-### Step 1 — Run the Database
-Open MySQL Workbench → File → Open SQL Script → select `database.sql` → Run All
-
-### Step 2 — Set Your DB Password
-Open `src/main/java/com/abc/util/DBConnection.java`
-Change line: `private static final String DB_PASS = "YOUR_MYSQL_PASSWORD";`
-
-### Step 3 — Import into Eclipse JEE
-- File → Import → Maven → Existing Maven Projects → Browse to this folder → Finish
-- Right-click project → Maven → Update Project → OK
-
-### Step 4 — Add WildFly Server
-- Window → Preferences → Server → Runtime Environments → Add → WildFly → Browse to WildFly folder
-- Window → Show View → Servers → New Server → WildFly → Finish
-
-### Step 5 — Run
-- Right-click project → Run As → Run on Server → WildFly
-- Open browser: http://localhost:8080/ProtectionPlanApp/
-
----
-
 ## Features
 ### Customer Portal
 - Register / Login / Logout with secure SHA-256 hashed passwords
